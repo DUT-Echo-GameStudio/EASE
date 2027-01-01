@@ -65,13 +65,16 @@ EASE 致力于连接分散的创作工具、人工智能模型与数字资产，
 </tr>
 </table>
 
-## Contributors · 贡献者
+## Contributors & Collaborators · 贡献者与协作者
 
 感谢每一位参与 EASE 的伙伴。无论是编写代码、完善文档，还是测试工具、分享创作，你们都在帮助 EASE 成长。
 
 <!-- contributors:start -->
 <p align="center">
+  <a href="https://github.com/fenghua2006"><img src="https://github.com/fenghua2006.png?size=112" width="56" height="56" alt="@fenghua2006" title="@fenghua2006"></a>
   <a href="https://github.com/HayabusaHu"><img src="https://github.com/HayabusaHu.png?size=112" width="56" height="56" alt="@HayabusaHu" title="@HayabusaHu"></a>
+  <a href="https://github.com/kiiye9697"><img src="https://github.com/kiiye9697.png?size=112" width="56" height="56" alt="@kiiye9697" title="@kiiye9697"></a>
+  <a href="https://github.com/tyza66"><img src="https://github.com/tyza66.png?size=112" width="56" height="56" alt="@tyza66" title="@tyza66"></a>
 </p>
 <!-- contributors:end -->
 

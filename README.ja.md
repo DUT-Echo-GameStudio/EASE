@@ -65,13 +65,16 @@ EASE は制作ツール、AI モデル、デジタル資産を一つのプロジ
 </tr>
 </table>
 
-## Contributors · コントリビューター
+## Contributors & Collaborators · 貢献者と協力者
 
 コードやドキュメントの作成、ツールのテスト、作品の共有など、EASE に力を貸してくださる皆さんに感謝します。
 
 <!-- contributors:start -->
 <p align="center">
+  <a href="https://github.com/fenghua2006"><img src="https://github.com/fenghua2006.png?size=112" width="56" height="56" alt="@fenghua2006" title="@fenghua2006"></a>
   <a href="https://github.com/HayabusaHu"><img src="https://github.com/HayabusaHu.png?size=112" width="56" height="56" alt="@HayabusaHu" title="@HayabusaHu"></a>
+  <a href="https://github.com/kiiye9697"><img src="https://github.com/kiiye9697.png?size=112" width="56" height="56" alt="@kiiye9697" title="@kiiye9697"></a>
+  <a href="https://github.com/tyza66"><img src="https://github.com/tyza66.png?size=112" width="56" height="56" alt="@tyza66" title="@tyza66"></a>
 </p>
 <!-- contributors:end -->
 
