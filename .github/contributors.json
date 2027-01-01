@@ -1,4 +1,10 @@
 {
-  "repositories": ["EASE"],
-  "additional_users": []
+  "repositories": [
+    "EASE"
+  ],
+  "additional_users": [],
+  "collaborator_repositories": [
+    "EASE"
+  ],
+  "excluded_users": []
 }
