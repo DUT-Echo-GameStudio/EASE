@@ -1,0 +1,37 @@
+name: Update EASE contributors
+on:
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/contributors.json'
+      - '.github/update_contributors.py'
+      - '.github/workflows/contributors.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ease-contributors
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'DUT-Echo-GameStudio/EASE' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Refresh avatars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/update_contributors.py
+      - name: Commit only when the list changes
+        run: |
+          git add -- README.md README.zh-CN.md README.ja.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "docs: refresh EASE contributors"
+          git push origin HEAD:main

@@ -65,6 +65,18 @@ EASE 致力于连接分散的创作工具、人工智能模型与数字资产，
 </tr>
 </table>
 
+## Contributors · 贡献者
+
+感谢每一位参与 EASE 的伙伴。无论是编写代码、完善文档，还是测试工具、分享创作，你们都在帮助 EASE 成长。
+
+<!-- contributors:start -->
+<p align="center">
+  <a href="https://github.com/HayabusaHu"><img src="https://github.com/HayabusaHu.png?size=112" width="56" height="56" alt="@HayabusaHu" title="@HayabusaHu"></a>
+</p>
+<!-- contributors:end -->
+
+[查看本仓库的 GitHub 贡献者](https://github.com/DUT-Echo-GameStudio/EASE/graphs/contributors)
+
 ## Getting Started
 
 - **For Creators** — [访问官网](https://ease.echogamestudio.com/) · [申请内测](https://wj.qq.com/s2/29162987/m0fs/)

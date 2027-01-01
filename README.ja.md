@@ -65,6 +65,18 @@ EASE は制作ツール、AI モデル、デジタル資産を一つのプロジ
 </tr>
 </table>
 
+## Contributors · コントリビューター
+
+コードやドキュメントの作成、ツールのテスト、作品の共有など、EASE に力を貸してくださる皆さんに感謝します。
+
+<!-- contributors:start -->
+<p align="center">
+  <a href="https://github.com/HayabusaHu"><img src="https://github.com/HayabusaHu.png?size=112" width="56" height="56" alt="@HayabusaHu" title="@HayabusaHu"></a>
+</p>
+<!-- contributors:end -->
+
+[このリポジトリの貢献者を見る](https://github.com/DUT-Echo-GameStudio/EASE/graphs/contributors)
+
 ## Getting Started
 
 - **For Creators** — [公式サイト](https://ease.echogamestudio.com/) · [アルファテストに応募](https://wj.qq.com/s2/29162987/m0fs/)

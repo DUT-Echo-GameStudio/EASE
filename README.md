@@ -65,6 +65,18 @@ EASE aims to bring creative tools, AI models and digital assets together in a sh
 </tr>
 </table>
 
+## Contributors
+
+Thank you to everyone who helps build EASE, from writing code and documentation to testing tools and sharing artwork.
+
+<!-- contributors:start -->
+<p align="center">
+  <a href="https://github.com/HayabusaHu"><img src="https://github.com/HayabusaHu.png?size=112" width="56" height="56" alt="@HayabusaHu" title="@HayabusaHu"></a>
+</p>
+<!-- contributors:end -->
+
+[View contributors to this repository](https://github.com/DUT-Echo-GameStudio/EASE/graphs/contributors)
+
 ## Getting Started
 
 - **For Creators** — [Visit the website](https://ease.echogamestudio.com/) · [Apply for the Ink alpha](https://wj.qq.com/s2/29162987/m0fs/)
