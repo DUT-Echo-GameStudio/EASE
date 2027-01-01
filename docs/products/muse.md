@@ -1,6 +1,6 @@
 # EASE Muse
 
-<img src="../../assets/muse.gif" width="88" alt="Muse">
+<img src="../../assets/muse.webp" width="88" alt="Muse">
 
 **Planned · 规划中 · 計画中**
 

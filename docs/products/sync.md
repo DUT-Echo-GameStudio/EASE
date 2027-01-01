@@ -1,6 +1,6 @@
 # EASE Sync
 
-<img src="../../assets/sync.gif" width="88" alt="Sync">
+<img src="../../assets/sync.webp" width="88" alt="Sync">
 
 **Integration testing · 集成验证中 · 連携検証中**
 

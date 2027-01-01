@@ -1,6 +1,6 @@
 # EASE Ink
 
-<img src="../../assets/ink.gif" width="88" alt="Ink">
+<img src="../../assets/ink.webp" width="88" alt="Ink">
 
 **Krita · Closed alpha · 内测中 · クローズドアルファ**
 

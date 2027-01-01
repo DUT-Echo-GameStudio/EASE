@@ -4,7 +4,9 @@
 
 <p align="center">ゲーム開発者とデジタルアーティストのためのオープンソース AI 制作基盤。<br>使い慣れたツールでアイデアを試し、作品に残すものを自分で選べます。</p>
 
-<p align="center"><a href="https://ease.echogamestudio.com/"><img height="34" src="assets/website.svg" alt="Website"></a> &nbsp; <a href="docs/README.md"><img height="34" src="assets/docs.svg" alt="Developer docs"></a> &nbsp; <a href="https://wj.qq.com/s2/29162987/m0fs/"><img height="34" src="assets/alpha.svg" alt="Apply for Ink Alpha"></a> &nbsp; <a href="https://github.com/DUT-Echo-GameStudio/EASE"><img height="34" src="assets/star.svg" alt="Star EASE on GitHub"></a></p>
+<p align="center"><a href="https://ease.echogamestudio.com/"><img height="34" src="assets/website.svg" alt="Website"></a> &nbsp; <a href="docs/README.md"><img height="34" src="assets/docs.svg" alt="Developer docs"></a> &nbsp; <a href="https://wj.qq.com/s2/29162987/m0fs/"><img height="34" src="assets/alpha.svg" alt="Apply for Ink Alpha"></a> &nbsp; <a href="https://github.com/DUT-Echo-GameStudio/EASE/stargazers"><img height="34" src="assets/star.svg" alt="View stargazers"></a></p>
+
+<p align="center">EASE を応援するには、リポジトリ上部の <strong>☆ Star</strong> をクリックしてください。</p>
 
 <p align="center"><img width="100%" src="assets/integrations.png" alt="Krita · ComfyUI · WeCom · It’s a Plan"></p>
 
@@ -47,19 +49,19 @@ EASE は制作ツール、AI モデル、デジタル資産を一つのプロジ
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/ink.md"><img src="assets/ink.gif" width="76" alt="Ink"><br><strong>EASE Ink</strong></a><br>AI による描画支援</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/forge.md"><img src="assets/forge.gif" width="76" alt="Forge"><br><strong>EASE Forge</strong></a><br>3D モデリングと素材生成</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/surface.md"><img src="assets/surface.gif" width="76" alt="Surface"><br><strong>EASE Surface</strong></a><br>マテリアルとテクスチャ</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/ink.md"><img src="assets/ink.webp" width="76" alt="Ink"><br><strong>EASE Ink</strong></a><br>AI による描画支援</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/forge.md"><img src="assets/forge.webp" width="76" alt="Forge"><br><strong>EASE Forge</strong></a><br>3D モデリングと素材生成</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/surface.md"><img src="assets/surface.webp" width="76" alt="Surface"><br><strong>EASE Surface</strong></a><br>マテリアルとテクスチャ</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/motion.md"><img src="assets/motion.gif" width="76" alt="Motion"><br><strong>EASE Motion</strong></a><br>キャラクターの動きとアニメーション</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/muse.md"><img src="assets/muse.gif" width="76" alt="Muse"><br><strong>EASE Muse</strong></a><br>発想支援と参考資料の管理</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/flow.md"><img src="assets/flow.gif" width="76" alt="Flow"><br><strong>EASE Flow</strong></a><br>AI ワークフローの設計</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/motion.md"><img src="assets/motion.webp" width="76" alt="Motion"><br><strong>EASE Motion</strong></a><br>キャラクターの動きとアニメーション</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/muse.md"><img src="assets/muse.webp" width="76" alt="Muse"><br><strong>EASE Muse</strong></a><br>発想支援と参考資料の管理</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/flow.md"><img src="assets/flow.webp" width="76" alt="Flow"><br><strong>EASE Flow</strong></a><br>AI ワークフローの設計</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/vault.md"><img src="assets/vault.gif" width="76" alt="Vault"><br><strong>EASE Vault</strong></a><br>デジタル資産とバージョン管理</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/sync.md"><img src="assets/sync.gif" width="76" alt="Sync"><br><strong>EASE Sync</strong></a><br>ゲーム開発の進行管理と共同作業</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/guard.md"><img src="assets/guard.gif" width="76" alt="Guard"><br><strong>EASE Guard</strong></a><br>素材の保護と安全な配信</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/vault.md"><img src="assets/vault.webp" width="76" alt="Vault"><br><strong>EASE Vault</strong></a><br>デジタル資産とバージョン管理</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/sync.md"><img src="assets/sync.webp" width="76" alt="Sync"><br><strong>EASE Sync</strong></a><br>ゲーム開発の進行管理と共同作業</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/guard.md"><img src="assets/guard.webp" width="76" alt="Guard"><br><strong>EASE Guard</strong></a><br>素材の保護と安全な配信</td>
 </tr>
 </table>
 

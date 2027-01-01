@@ -1,6 +1,6 @@
 # EASE Vault
 
-<img src="../../assets/vault.gif" width="88" alt="Vault">
+<img src="../../assets/vault.webp" width="88" alt="Vault">
 
 **Planned · 规划中 · 計画中**
 

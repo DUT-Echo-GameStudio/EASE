@@ -4,7 +4,9 @@
 
 <p align="center">面向游戏与数字艺术创作者的开源 AI 协作平台。<br>连接工具、模型与创意，让复杂的创作变得简单。</p>
 
-<p align="center"><a href="https://ease.echogamestudio.com/"><img height="34" src="assets/website.svg" alt="Website"></a> &nbsp; <a href="docs/README.md"><img height="34" src="assets/docs.svg" alt="Developer docs"></a> &nbsp; <a href="https://wj.qq.com/s2/29162987/m0fs/"><img height="34" src="assets/alpha.svg" alt="Apply for Ink Alpha"></a> &nbsp; <a href="https://github.com/DUT-Echo-GameStudio/EASE"><img height="34" src="assets/star.svg" alt="Star EASE on GitHub"></a></p>
+<p align="center"><a href="https://ease.echogamestudio.com/"><img height="34" src="assets/website.svg" alt="Website"></a> &nbsp; <a href="docs/README.md"><img height="34" src="assets/docs.svg" alt="Developer docs"></a> &nbsp; <a href="https://wj.qq.com/s2/29162987/m0fs/"><img height="34" src="assets/alpha.svg" alt="Apply for Ink Alpha"></a> &nbsp; <a href="https://github.com/DUT-Echo-GameStudio/EASE/stargazers"><img height="34" src="assets/star.svg" alt="View stargazers"></a></p>
+
+<p align="center">想支持 EASE？点击仓库页面顶部的 <strong>☆ Star</strong>。</p>
 
 <p align="center"><img width="100%" src="assets/integrations.png" alt="Krita · ComfyUI · WeCom · It’s a Plan"></p>
 
@@ -47,19 +49,19 @@ EASE 致力于连接分散的创作工具、人工智能模型与数字资产，
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/ink.md"><img src="assets/ink.gif" width="76" alt="Ink"><br><strong>EASE Ink</strong></a><br>AI 辅助绘画</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/forge.md"><img src="assets/forge.gif" width="76" alt="Forge"><br><strong>EASE Forge</strong></a><br>三维建模与资产生成</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/surface.md"><img src="assets/surface.gif" width="76" alt="Surface"><br><strong>EASE Surface</strong></a><br>材质与纹理制作</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/ink.md"><img src="assets/ink.webp" width="76" alt="Ink"><br><strong>EASE Ink</strong></a><br>AI 辅助绘画</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/forge.md"><img src="assets/forge.webp" width="76" alt="Forge"><br><strong>EASE Forge</strong></a><br>三维建模与资产生成</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/surface.md"><img src="assets/surface.webp" width="76" alt="Surface"><br><strong>EASE Surface</strong></a><br>材质与纹理制作</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/motion.md"><img src="assets/motion.gif" width="76" alt="Motion"><br><strong>EASE Motion</strong></a><br>角色动作与动画</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/muse.md"><img src="assets/muse.gif" width="76" alt="Muse"><br><strong>EASE Muse</strong></a><br>灵感探索与参考管理</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/flow.md"><img src="assets/flow.gif" width="76" alt="Flow"><br><strong>EASE Flow</strong></a><br>AI 工作流编排</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/motion.md"><img src="assets/motion.webp" width="76" alt="Motion"><br><strong>EASE Motion</strong></a><br>角色动作与动画</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/muse.md"><img src="assets/muse.webp" width="76" alt="Muse"><br><strong>EASE Muse</strong></a><br>灵感探索与参考管理</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/flow.md"><img src="assets/flow.webp" width="76" alt="Flow"><br><strong>EASE Flow</strong></a><br>AI 工作流编排</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="docs/products/vault.md"><img src="assets/vault.gif" width="76" alt="Vault"><br><strong>EASE Vault</strong></a><br>数字资产与版本管理</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/sync.md"><img src="assets/sync.gif" width="76" alt="Sync"><br><strong>EASE Sync</strong></a><br>游戏项目管理与开发协作</td>
-<td width="33%" align="center" valign="top"><a href="docs/products/guard.md"><img src="assets/guard.gif" width="76" alt="Guard"><br><strong>EASE Guard</strong></a><br>资产保护与安全发行</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/vault.md"><img src="assets/vault.webp" width="76" alt="Vault"><br><strong>EASE Vault</strong></a><br>数字资产与版本管理</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/sync.md"><img src="assets/sync.webp" width="76" alt="Sync"><br><strong>EASE Sync</strong></a><br>游戏项目管理与开发协作</td>
+<td width="33%" align="center" valign="top"><a href="docs/products/guard.md"><img src="assets/guard.webp" width="76" alt="Guard"><br><strong>EASE Guard</strong></a><br>资产保护与安全发行</td>
 </tr>
 </table>
 

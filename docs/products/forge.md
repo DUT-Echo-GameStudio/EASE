@@ -1,6 +1,6 @@
 # EASE Forge
 
-<img src="../../assets/forge.gif" width="88" alt="Forge">
+<img src="../../assets/forge.webp" width="88" alt="Forge">
 
 **Planned · 规划中 · 計画中**
 

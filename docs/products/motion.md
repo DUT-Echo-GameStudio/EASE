@@ -1,6 +1,6 @@
 # EASE Motion
 
-<img src="../../assets/motion.gif" width="88" alt="Motion">
+<img src="../../assets/motion.webp" width="88" alt="Motion">
 
 **Planned · 规划中 · 計画中**
 

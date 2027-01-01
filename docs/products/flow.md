@@ -1,6 +1,6 @@
 # EASE Flow
 
-<img src="../../assets/flow.gif" width="88" alt="Flow">
+<img src="../../assets/flow.webp" width="88" alt="Flow">
 
 **Planned · 规划中 · 計画中**
 

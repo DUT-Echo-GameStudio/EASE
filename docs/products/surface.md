@@ -1,6 +1,6 @@
 # EASE Surface
 
-<img src="../../assets/surface.gif" width="88" alt="Surface">
+<img src="../../assets/surface.webp" width="88" alt="Surface">
 
 **Planned · 规划中 · 計画中**
 

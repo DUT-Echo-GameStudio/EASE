@@ -1,6 +1,6 @@
 # EASE Guard
 
-<img src="../../assets/guard.gif" width="88" alt="Guard">
+<img src="../../assets/guard.webp" width="88" alt="Guard">
 
 **Planned · 规划中 · 計画中**
 
